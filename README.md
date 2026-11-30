@@ -1,22 +1,32 @@
-# Offensive Security & Research Lab
+# Hi there, I'm Daniil Kordyukov 👋
 
-A collection of custom security automation tools, vulnerability research notes, and practical lab walkthroughs focused on web application and network security.
+### Aspiring Offensive Security Researcher & Penetration Tester
 
-## Repository Structure
-* `tools/` — Custom CLI utilities written in Python and Bash for security auditing and reconnaissance.
-* `writeups/` — Step-by-step technical reports and remediation guides for TryHackMe, OverTheWire, and PortSwigger labs.
-* `notes/` — Quick-reference cheat sheets on Linux administration, networking protocols, and penetration testing tools.
+I focus on web application security, network traffic analysis, and building custom automation tools for security auditing. Currently dedicated to daily hands-on practice in offensive security, CTF challenges, and vulnerability research.
 
-## Featured Tools
-### 1. SecPass (`tools/secpass.py`)
-A command-line password auditing toolkit that calculates password entropy, estimates GPU brute-force cracking time, checks credentials against known leaked lists, and generates cryptographically secure passwords.
+---
 
-**Usage:**
-```bash
-python3 tools/secpass.py
-```
+### 🛠 Core Skills & Technologies
+![Linux](https://shields.io)
+![Python](https://shields.io)
+![Bash](https://shields.io)
+![Wireshark](https://shields.io)
+![Burp Suite](https://shields.io)
+![Git](https://shields.io)
 
-## Core Focus Areas
-* **Systems & Networking:** Linux Administration, TCP/IP, Traffic Analysis (Wireshark)
-* **Web Security:** HTTP/HTTPS, OWASP Top 10, Burp Suite
-* **Automation:** Python Scripting, Bash
+---
+
+### 🎯 Current Focus Areas
+* **Web Application Security:** Exploring OWASP Top 10 vulnerabilities (SQLi, XSS, IDOR, SSRF) and HTTP protocol mechanics.
+* **Systems & Networking:** Linux administration, TCP/IP stack, packet inspection, and network reconnaissance.
+* **Security Tooling:** Developing CLI utilities in Python and Bash to automate routine security checks.
+
+---
+
+### 📂 Featured Repositories
+* **[security-research](https://github.com)** — My main lab repository containing custom security scripts, TryHackMe/PortSwigger writeups, and technical cheat sheets.
+
+---
+
+### 📊 GitHub Activity
+![Daniil's GitHub Stats](https://vercel.app)
